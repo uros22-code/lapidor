@@ -228,21 +228,27 @@ a {
 .top-bar {
   background-color: #121417;
   color: #d1d5db;
-  font-size: 0.82rem;
+  font-size: 0.76rem;
   padding: 8px 0;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
 }
 
 .top-bar-content {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 16px;
 }
 
 .top-bar-right {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 11px;
+  flex-shrink: 0;
+}
+
+.top-link {
+  white-space: nowrap;
 }
 
 .top-link:hover { color: var(--gold-light); }
@@ -1392,9 +1398,11 @@ iframe[src*="netlify"],
   }
 
   .top-bar-right {
-    gap: 12px;
+    gap: 8px 10px;
     flex-wrap: wrap;
     justify-content: center;
+    flex-shrink: 1;
+    max-width: 100%;
   }
 
   .brand-statement-title {

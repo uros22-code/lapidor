@@ -5,3 +5,8 @@
   from = "/brosura"
   to = "/brosura.html"
   status = 301
+
+[[redirects]]
+  from = "/cenik"
+  to = "/cenik.html"
+  status = 301

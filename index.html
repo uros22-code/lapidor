@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="sl">
 <head>
  <!-- Google Tag (gtag.js) - Google Analytics -->
@@ -68,14 +68,14 @@
        "name": [
          "Naša zgodba",
          "Naši izdelki",
-         "Obdelava površin",
+         "Cenik",
          "Ekskluzivna Brošura",
          "Kontakt"
        ],
        "url": [
          "https://lapidor.si/#nasazgodba",
          "https://lapidor.si/#nasiizdelki",
-         "https://lapidor.si/#obdelava",
+         "https://lapidor.si/cenik.html",
          "https://lapidor.si/brosura.html",
          "https://lapidor.si/#kontakt"
        ]
@@ -179,6 +179,8 @@
    <div class="top-bar-right">
     <a href="brosura.html" class="top-link"><i class="fa-solid fa-book-open text-gold"></i> <span data-i18n="nav_brochure">BROŠURA</span></a>
     <span class="divider">|</span>
+    <a href="cenik.html" class="top-link"><i class="fa-solid fa-tags text-gold"></i> <span data-i18n="nav_pricelist">CENIK</span></a>
+    <span class="divider">|</span>
     <a href="#vzorci" class="top-link"><i class="fa-solid fa-paper-plane text-gold"></i> <span data-i18n="top_inquiry">POŠLJI POVPRAŠEVANJE</span></a>
     <span class="divider">|</span>
     <a href="tel:+38631529003" class="top-link"><i class="fa-solid fa-phone text-gold"></i> +386 (0)31 529 003</a>
@@ -208,6 +210,7 @@
      <li><a href="#domov" class="nav-link active" data-i18n="nav_home">DOMOV</a></li>
      <li><a href="#nasazgodba" class="nav-link" data-i18n="nav_story">NAŠA ZGODBA</a></li>
      <li><a href="#nasiizdelki" class="nav-link" data-i18n="nav_products">NAŠI IZDELKI</a></li>
+     <li><a href="cenik.html" class="nav-link" data-i18n="nav_pricelist">CENIK</a></li>
      <li><a href="#kontakt" class="nav-link" data-i18n="nav_contact">KONTAKT</a></li>
      <li><a href="brosura.html" class="nav-link" data-i18n="nav_brochure">BROŠURA</a></li>
     </ul>
@@ -582,6 +585,25 @@
      </div>
     </div>
 
+   </div>
+
+   <!-- CENIK CALLOUT BANNER -->
+   <div id="cenik-sekcija" style="margin-top: 56px; background: var(--bg-dark-accent); color: #ffffff; border: 1.5px solid var(--gold-primary); border-radius: var(--radius-md); padding: 36px 40px; display: flex; align-items: center; justify-content: space-between; gap: 28px; flex-wrap: wrap; box-shadow: 0 12px 30px rgba(0,0,0,0.12);">
+    <div style="flex: 1; min-width: 260px;">
+     <span class="section-tag" style="color: var(--gold-light); display: block; margin-bottom: 6px; font-size: 1rem;" data-i18n="pricelist_banner_tag">KATALOG IN CENIK 2026/2027</span>
+     <h3 style="color: #ffffff; font-size: 1.85rem; margin-bottom: 8px;" data-i18n="pricelist_banner_title">CENIK IZDELKOV IZ MARMORJA - ROČNO DELO</h3>
+     <p style="color: rgba(255, 255, 255, 0.85); font-size: 0.98rem; line-height: 1.6; margin: 0;" data-i18n="pricelist_banner_desc">
+      Preverite cene izbranih unikatnih skulptur, kopalnih kadi, umivalnikov, vaz in vodnjakov z vsemi tehničnimi podatki ter dimenzijami.
+     </p>
+    </div>
+    <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+     <a href="cenik.html" class="btn btn-gold" data-i18n="btn_view_pricelist">
+      <i class="fa-solid fa-tags"></i> ODPRI CENIK (ONLINE)
+     </a>
+     <a href="assets/LAPIDOR_Cenik_Izdelkov.pdf" download class="btn btn-outline-gold" style="color: #ffffff; border-color: var(--gold-primary);" data-i18n="btn_download_pricelist">
+      <i class="fa-solid fa-file-pdf"></i> PRENESI CENIK (PDF)
+     </a>
+    </div>
    </div>
   </div>
  </section>
@@ -1771,6 +1793,7 @@
       <li><a href="#domov" data-i18n="nav_home">Domov</a></li>
       <li><a href="#nasazgodba" data-i18n="nav_story">Naša Zgodba</a></li>
       <li><a href="#nasiizdelki" data-i18n="nav_products">Naši Izdelki</a></li>
+      <li><a href="cenik.html" data-i18n="nav_pricelist">Cenik</a></li>
       <li><a href="brosura.html" data-i18n="nav_brochure">Brošura</a></li>
       <li><a href="#vzorci" data-i18n="top_inquiry">Povpraševanje</a></li>
       <li><a href="pravno-obvestilo.html">Pravno obvestilo &amp; GDPR</a></li>
@@ -1893,7 +1916,7 @@
  </div>
 
  <!-- JS Engine -->
- <script src="main.js?v=1.6"></script>
+ <script src="main.js?v=1.7"></script>
 </body>
 </html>
 

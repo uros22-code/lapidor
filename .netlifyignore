@@ -12,3 +12,4 @@ Backup/
 *.txt
 *.png
 !assets/*.png
+!assets/*.pdf
